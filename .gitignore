@@ -20,3 +20,9 @@ dist/
 # Windows temporary files
 Thumbs.db
 desktop.ini
+
+# Local tool files (never upload)
+CLAUDE.md
+AGENTS.md
+.claude/
+.cursorrules

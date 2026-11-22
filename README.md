@@ -179,6 +179,18 @@ the total) are checked only by the backend, so the UI shows the ROLLBACK message
 Hiding pages and buttons by role in React is only for a better experience: the real authorization is
 done by Spring Security in the backend.
 
+## Quiz 4 - Testing Evidence
+
+The folder `Quiz4 - Testing evidence` contains the evidence that the application was tested:
+
+- `Testing-Evidence.pdf` - summary tables of all the tests and every screenshot with its explanation
+- `backend/` - 13 screenshots of the REST API tested with Swagger (B01-B12)
+- `ui/` - 12 screenshots of the complete application (React + Spring Boot + SQL Server) (U01-U12)
+
+The tests cover: valid purchase (COMMIT), insufficient inventory and insufficient payment (ROLLBACK),
+invalid input (400), unauthorized access (401), forbidden operation (403), product not found (404),
+and that no partial data remains after a rollback.
+
 ## Test Accounts
 
 All test users have the password `Password123!` (saved encrypted with BCrypt).
