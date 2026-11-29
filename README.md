@@ -294,6 +294,7 @@ ECommerceTransactionalWebApp/
 ├── database/                    SQL Server scripts
 ├── screenshots/                 screenshots of the application
 ├── docs/                        conceptual and logical schema
+├── presentation/                project presentation slides (PDF)
 ├── Quiz1 - Database completion/ Quiz 1 deliverable
 ├── Quiz4 - Testing evidence/    testing evidence (Swagger and UI)
 └── README.md
